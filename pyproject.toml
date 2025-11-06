@@ -6,7 +6,7 @@ build-backend = "hatchling.build"
 packages = ["src/mcp_server_replicate"]
 
 [project]
-name = "mcp-server-replicate"
+name = "iflow-mcp_mcp-server-replicate"
 version = "0.1.9"
 description = "FastMCP server implementation for the Replicate API, providing resource-based access to AI model inference"
 readme = "README.md"
